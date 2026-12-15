@@ -1,0 +1,5 @@
+id,canal,cliente,produto,etapa,valor,quantidade,data
+L1,loja,Marina Souza,Café especial 500g,pago,"54,90",1,2026-12-15T09:12
+L2,loja,Paulo Mendes,Caneca de cerâmica,enviado,"89,00",2,2026-12-15T09:40
+L3,loja,Rita Alves,Café especial 500g,carrinho,"54,90",1,2026-12-15T10:05
+L4,loja,Igor Santos,Moedor manual,visita,"219,00",1,2026-12-15T11:15

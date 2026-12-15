@@ -1,0 +1,14 @@
+{"id":"L1","canal":"loja","cliente":"Marina Souza","produto":"Café especial 500g","etapa":"pago","valor":54.90,"data":"2026-12-15T09:12"}
+{"id":"L2","canal":"loja","cliente":"Paulo Mendes","produto":"Caneca de cerâmica","etapa":"enviado","valor":89.00,"quantidade":2,"data":"2026-12-15T09:40"}
+{"id":"L3","canal":"loja","cliente":"Rita Alves","produto":"Café especial 500g","etapa":"carrinho","valor":54.90,"data":"2026-12-15T10:05"}
+{"id":"S1","canal":"site","cliente":"joao@exemplo.com","produto":"Assinatura mensal","etapa":"pago","valor":"R$ 39,90","data":"2026-12-15T08:31"}
+{"id":"S2","canal":"site","cliente":"Beatriz Lima","produto":"Caneca de cerâmica","etapa":"visita","valor":89.00,"data":"2026-12-15T08:47"}
+{"id":"S3","canal":"site","cliente":"Caio Prado","produto":"Moedor manual","etapa":"pedido","valor":219.00,"data":"2026-12-15T09:02"}
+{"id":"S4","canal":"site","cliente":"Duda Ferreira","produto":"Café especial 500g","etapa":"pago","valor":54.90,"quantidade":3,"data":"2026-12-15T10:20"}
+{"id":"M1","canal":"marketplace","cliente":"Eduardo Reis","produto":"Moedor manual","etapa":"enviado","valor":229.00,"data":"2026-12-15T07:58"}
+{"id":"M2","canal":"marketplace","cliente":"Fernanda Gil","produto":"Assinatura mensal","etapa":"cancelado","valor":39.90,"data":"2026-12-15T08:15"}
+{"id":"M3","canal":"marketplace","cliente":"Gustavo Melo","produto":"Caneca de cerâmica","etapa":"pago","valor":94.90,"data":"2026-12-15T09:33"}
+{"id":"W1","canal":"whatsapp","cliente":"+55 11 98765-4321","produto":"Café especial 500g","etapa":"pago","valor":54.90,"quantidade":2,"data":"2026-12-15T10:41"}
+{"id":"W2","canal":"whatsapp","cliente":"Helena Prado","produto":"Assinatura mensal","etapa":"carrinho","valor":39.90,"data":"2026-12-15T11:03"}
+{"id":"S4","canal":"site","cliente":"Duda Ferreira","produto":"Café especial 500g","etapa":"pago","valor":54.90,"quantidade":3,"data":"2026-12-15T10:20"}
+{"id":"L4","canal":"loja","cliente":"Igor Santos","produto":"Moedor manual","etapa":"visita","valor":219.00,"data":"2026-12-15T11:15"}
