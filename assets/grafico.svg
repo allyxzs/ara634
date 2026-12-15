@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" font-family="Georgia, serif">
+<rect width="720" height="430" fill="#f3e7d3"/>
+<text x="40" y="44" font-size="24" fill="#4a2c14">ARA 634 — Ponte de Vendas</text>
+<text x="40" y="72" font-size="15" fill="#7a5a3a">demo local 2026-12-15: 13 registros · 7 vendas confirmadas · receita R$ 871,20 · ticket médio R$ 124,45</text>
+<polygon points="80,118 640,118 606,162 114,162" fill="#c97b4a"/><text x="360" y="146" font-size="16" fill="#fff4e0" text-anchor="middle">visita · 12 (100.0%)</text>
+<polygon points="117,168 603,168 569,212 151,212" fill="#b4652f"/><text x="360" y="196" font-size="16" fill="#fff4e0" text-anchor="middle">carrinho · 10 (83.3%)</text>
+<polygon points="154,218 567,218 533,262 188,262" fill="#9c5226"/><text x="360" y="246" font-size="16" fill="#fff4e0" text-anchor="middle">pedido · 8 (80.0%)</text>
+<polygon points="172,268 548,268 514,312 206,312" fill="#7e3f1c"/><text x="360" y="296" font-size="16" fill="#fff4e0" text-anchor="middle">pago · 7 (87.5%)</text>
+<polygon points="264,318 457,318 423,362 298,362" fill="#5f2d12"/><text x="360" y="346" font-size="16" fill="#fff4e0" text-anchor="middle">enviado · 2 (28.6%)</text>
+<rect x="330" y="372" width="60" height="30" fill="#5f2d12"/>
+<text x="360" y="424" font-size="14" fill="#7a5a3a" text-anchor="middle">conversão geral 58.3% · 1 duplicado removido</text>
+</svg>
